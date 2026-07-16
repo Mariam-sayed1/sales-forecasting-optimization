@@ -1,0 +1,22 @@
+aliases:
+  champion: '14'
+creation_timestamp: 1781475514742
+deployment_job_id: null
+deployment_job_state: null
+description: 'XGBoost regression pipeline for Rossmann Store Sales Forecasting.
+
+
+  - Dataset: 844,338 records | 1,115 stores
+
+  - Features: 19 engineered features
+
+  - Best Performance: R² = 0.8306 | MAE = €815 | RMSE = €1,150
+
+  - Pipeline: StandardScaler → XGBoost Regressor
+
+  - Target: Log-transformed daily sales (reversed with expm1 at inference)
+
+  - Deployed via: Streamlit'
+last_updated_timestamp: 1783488147715
+name: rossmann-sales-forecasting-model
+workspace: default
